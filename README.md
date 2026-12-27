@@ -1,6 +1,6 @@
-# 梦幻五开助手（MHXY Tool）
+# 梦幻工具（MHXY Tool）
 
-一款开箱即用、纯本地运行的《梦幻西游》五开辅助工具，自带运行环境，无需安装 Java，双击启动后在后台静默运行，打开浏览器访问 http://localhost:8080 即可使用。
+一款开箱即用、纯本地运行的《梦幻西游》辅助工具，自带运行环境，无需安装 Java，双击启动后在后台静默运行，打开浏览器访问 `http://localhost:8080` 即可使用。
 
 > 当前版本：**v1.0.0**（限时免费体验至 **2027-03-01**）
 
@@ -13,18 +13,18 @@
 - **跑商助手**：五大主城 15 种商品比价、多角色加权进价与盈亏统计、刷新倒计时
 - **自动答题**：16,000+ 科举/师门/看图题库、战斗中自动暂停
 - **角色状态监测**：人物血蓝/专注/愤怒（满值 150 估算）、召唤兽血蓝、自动战斗剩余回合、验证弹窗声音提醒
-- **体活监控 / 计时日程 / 物价收益 / 摊位扫描 / 笔记待办**：数据全部持久化到本地 SQLite（mhxy.db）
+- **体活监控 / 计时日程 / 物价收益 / 摊位扫描 / 笔记待办**：数据全部持久化到本地 SQLite（`mhxy.db`）
 
 ## 下载与使用
 
 前往本仓库 **[Releases](https://github.com/obb767/MHXY_TOOL/releases)** 页面下载对应系统安装包：
 
-- **Windows (x64)**：MhxyWebService-1.0.0-windows-x64.exe（安装版）或 MhxyWebService-1.0.0-windows-x64.zip（绿色解压即用）
-- **macOS Apple 芯片 (M1/M2/M3/M4)**：MhxyWebService-1.0.0-macos-arm64.dmg
-- **macOS Intel 芯片**：MhxyWebService-1.0.0-macos-x64.dmg
-- **Linux (x64)**：MhxyWebService-1.0.0-linux-x64.deb / MhxyWebService-1.0.0-linux-x64.tar.gz
+- **Windows (x64)**：`MhxyWebService-1.0.0-windows-x64.exe`（安装版）或 `MhxyWebService-1.0.0-windows-x64.zip`（绿色解压即用）
+- **macOS Apple 芯片 (M1/M2/M3/M4)**：`MhxyWebService-1.0.0-macos-arm64.dmg`
+- **macOS Intel 芯片**：`MhxyWebService-1.0.0-macos-x64.dmg`
+- **Linux (x64)**：`MhxyWebService-1.0.0-linux-x64.deb` / `MhxyWebService-1.0.0-linux-x64.tar.gz`
 
 ### 启动方式
-1. 安装或解压后直接双击运行 MhxyWebService（后台静默启动，无黑框窗口，系统托盘会显示红色「梦」图标）。
-2. 打开浏览器访问 **http://localhost:8080** 即可使用；右键系统托盘图标可快速打开页面或退出后台服务。
-3. 首次启动会在执行目录自动创建本地数据库 mhxy.db。
+1. 安装或解压后直接双击运行 `MhxyWebService`（后台静默启动，无黑框窗口，系统托盘会显示红色「梦」图标）。
+2. 打开浏览器访问 **`http://localhost:8080`** 即可使用；右键系统托盘图标可快速打开页面或退出后台服务。
+3. 首次启动会在执行目录自动创建本地数据库 `mhxy.db`。
